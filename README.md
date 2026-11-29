@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="client/src/assets/Logo.png" alt="Carcinome — project visual" width="156">
+  <img src="docs/readme/project-art.webp" alt="Hands opening a ribbon-shaped cancer-awareness guide" width="220">
 </p>
 
 <h1 align="center">Carcinome</h1>
